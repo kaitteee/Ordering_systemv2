@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#FFFDF8"
+    android:padding="20dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:gravity="center"
+        android:background="#00008B"
+        android:text="NU Ordering System"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:text="Welcome, student!"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="#17264A" />
+
+    <!-- Instruction -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:text="Choose your perfume"
+        android:textSize="14sp" />
+
+    <RadioGroup
+        android:id="@+id/perfumeGroup"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="25dp"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/vanillaLace"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:button="@null"
+            android:buttonTint="#7952C7"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:text="Vanilla Lace"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/loveSpell"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:button="@null"
+            android:buttonTint="#7952C7"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:text="Love Spell"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/velvetPetals"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:button="@null"
+            android:buttonTint="#7952C7"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:text="Velvet Petals"
+            android:textSize="16sp" />
+
+        <RadioButton
+            android:id="@+id/bombshell"
+            android:layout_width="match_parent"
+            android:layout_height="90dp"
+            android:button="@null"
+            android:buttonTint="#7952C7"
+            android:gravity="center_vertical"
+            android:padding="10dp"
+            android:text="Bombshell"
+            android:textSize="16sp" />
+
+    </RadioGroup>
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+
+    <Button
+        android:id="@+id/viewOrder"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:backgroundTint="#7952C7"
+        android:text="VIEW ORDER"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold" />
+
+</LinearLayout>
