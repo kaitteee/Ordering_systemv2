@@ -32,6 +32,7 @@
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
         android:text="Welcome! Please login to continue."
+        android:textColor="#00008B"
         android:layout_marginTop="8dp" />
 
     <EditText
@@ -57,6 +58,7 @@
         android:layout_width="251dp"
         android:layout_height="45dp"
         android:layout_marginTop="41dp"
+        android:backgroundTint="#00008B"
         android:text="LOGIN" />
 
 </LinearLayout>

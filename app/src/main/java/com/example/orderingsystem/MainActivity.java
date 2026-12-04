@@ -1,4 +1,3 @@
-
 package com.example.orderingsystem;
 
 import android.os.Bundle;
@@ -26,7 +25,7 @@ public class MainActivity extends AppCompatActivity {
             String user = username.getText().toString();
             String pass = password.getText().toString();
 
-            if (user.equals("admin") && pass.equals("12345")) {
+            if (user.equals("rojales") && pass.equals("12345")) {
                 Intent intent = new Intent(MainActivity.this, DashboardActivity.class);
                 startActivity(intent);
             } else {
